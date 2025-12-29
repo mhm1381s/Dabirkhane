@@ -1,0 +1,278 @@
+html{
+  direction: rtl;
+}
+body{
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Vazirmatn',system-ui,sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+html.theme-dark body,
+body.theme-dark{
+  background: radial-gradient(circle at top,#020617,#020617 45%,#022c22 100%);
+  color: #e5e7eb;
+}
+html.theme-dark .glass-card{
+  background: rgba(15,23,42,0.9);
+  backdrop-filter: blur(18px);
+  border-color: rgba(30,64,175,0.4);
+}
+html.theme-light body,
+body.theme-light{
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 50%, #a7f3d0 100%);
+  color: #000 !important;
+}
+html.theme-light .glass-card,
+body.theme-light .glass-card{
+  background: rgba(255,255,255,1);
+  border: 1px solid rgba(16,185,129,0.3);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(16,185,129,0.15);
+  color: #000 !important;
+}
+html.theme-light *{
+  color: #000 !important;
+}
+
+/* استایل دکمه خروج در حالت روشن */
+html.theme-light .logout-btn{
+  background-color: rgba(16,185,129,0.85) !important;
+  color: #ffffff !important;
+}
+
+html.theme-light .logout-btn:hover{
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+html.theme-light .logout-btn .material-icons{
+  color: #ffffff !important;
+}
+
+/* کلک برای تبدیل همه پس‌زمینه‌های طوسی به سبز روشن */
+html.theme-light [class*="bg-slate"],
+html.theme-light [class*="bg-gray"]{
+  background-color: #d1fae5 !important;
+}
+
+html.theme-light .bg-slate-950\/70,
+html.theme-light .bg-slate-950\/60,
+html.theme-light .bg-slate-950\/50{
+  background-color: rgba(240,253,244,0.95) !important; 
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(16,185,129,0.12);
+}
+html.theme-light .bg-slate-900\/70,
+html.theme-light .bg-slate-900\/60,
+html.theme-light .bg-slate-900\/50{
+  background-color: rgba(220,252,231,0.95) !important;
+}
+html.theme-light .bg-slate-950,
+html.theme-light .bg-slate-900{
+  background-color: #d1fae5 !important; 
+}
+html.theme-light .bg-slate-800,
+html.theme-light .bg-slate-800\/80,
+html.theme-light .bg-slate-800\/70,
+html.theme-light .bg-slate-800\/60,
+html.theme-light .bg-slate-800\/50,
+html.theme-light .bg-slate-800\/40{
+  background-color: rgba(167,243,208,0.7) !important; 
+}
+html.theme-light .bg-slate-900\/80{
+  background-color: rgba(187,247,208,0.8) !important; 
+}
+html.theme-light .bg-slate-900\/60{
+  background-color: rgba(220,252,231,0.8) !important; 
+}
+html.theme-light .bg-slate-700,
+html.theme-light .bg-slate-700\/80,
+html.theme-light .bg-slate-700\/70,
+html.theme-light .bg-slate-700\/60,
+html.theme-light .bg-slate-700\/50,
+html.theme-light .bg-slate-700\/40{
+  background-color: rgba(187,247,208,0.75) !important; 
+}
+html.theme-light .bg-slate-600,
+html.theme-light .bg-slate-600\/80,
+html.theme-light .bg-slate-600\/70{
+  background-color: rgba(167,243,208,0.8) !important; 
+}
+html.theme-light .bg-slate-500,
+html.theme-light .bg-slate-500\/80,
+html.theme-light .bg-slate-500\/70{
+  background-color: rgba(134,239,172,0.8) !important; 
+}
+html.theme-light .bg-slate-400,
+html.theme-light .bg-slate-300,
+html.theme-light .bg-slate-200{
+  background-color: #ecfdf5 !important; 
+}
+html.theme-light .bg-slate-100,
+html.theme-light .bg-slate-50{
+  background-color: #f0fdf4 !important; 
+}
+
+/* کلک برای بوردرها */
+html.theme-light [class*="border-slate"],
+html.theme-light [class*="border-gray"]{
+  border-color: rgba(16,185,129,0.35) !important;
+}
+
+html.theme-light .border-slate-700,
+html.theme-light .border-slate-700\/60,
+html.theme-light .border-slate-700\/70,
+html.theme-light .border-slate-700\/40,
+html.theme-light .border-slate-600,
+html.theme-light .border-slate-500,
+html.theme-light .border-slate-800\/80,
+html.theme-light .border-slate-800,
+html.theme-light .border-slate-900{
+  border-color: rgba(16,185,129,0.35) !important;
+}
+
+html.theme-light .tag,
+html.theme-light .badge{
+  background-color: rgba(134,239,172,0.3) !important;
+  border-radius: 12px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* استایل برای کارت تاریخچه و رویدادها */
+html.theme-light .history-card{
+  background-color: #ffffff !important;
+  border: 1px solid rgba(34,197,94,0.25) !important;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(16,185,129,0.08);
+  transition: all 0.3s ease;
+}
+
+html.theme-light .history-card:hover{
+  box-shadow: 0 4px 16px rgba(16,185,129,0.15);
+  transform: translateY(-2px);
+}
+
+/* استایل جدید برای جداول */
+html.theme-light table{
+  color: #000 !important;
+  background-color: #ffffff !important;
+  border-radius: 16px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  box-shadow: 0 2px 12px rgba(16,185,129,0.1);
+}
+
+html.theme-light thead tr{
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+html.theme-light thead tr th{
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 16px 20px;
+  font-size: 15px;
+  text-align: right;
+  border: none;
+}
+
+html.theme-light thead tr th:first-child{
+  border-top-right-radius: 16px;
+}
+
+html.theme-light thead tr th:last-child{
+  border-top-left-radius: 16px;
+}
+
+html.theme-light tbody tr{
+  transition: all 0.2s ease;
+}
+
+html.theme-light tbody tr td{
+  padding: 14px 20px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(16,185,129,0.1);
+}
+
+html.theme-light tbody tr:nth-child(odd){
+  background-color: #ffffff !important;
+}
+
+html.theme-light tbody tr:nth-child(even){
+  background-color: #fefce8 !important;
+}
+
+html.theme-light tbody tr:hover{
+  background-color: rgba(187,247,208,0.4) !important;
+  transform: scale(1.01);
+  box-shadow: 0 2px 8px rgba(16,185,129,0.15);
+}
+
+html.theme-light tbody tr:last-child td{
+  border-bottom: none;
+}
+
+html.theme-light tbody tr:last-child td:first-child{
+  border-bottom-right-radius: 16px;
+}
+
+html.theme-light tbody tr:last-child td:last-child{
+  border-bottom-left-radius: 16px;
+}
+
+/* کلک نهایی برای رنگ‌های text */
+html.theme-light [class*="text-slate"],
+html.theme-light [class*="text-gray"]{
+  color: #000 !important;
+}
+
+/* استایل اسکرول بار سفارشی */
+.custom-scrollbar::-webkit-scrollbar{
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track{
+  background: rgba(15,23,42,0.3);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb{
+  background: rgba(16,185,129,0.5);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover{
+  background: rgba(16,185,129,0.7);
+}
+
+html.theme-light .custom-scrollbar::-webkit-scrollbar-track{
+  background: rgba(220,252,231,0.3);
+}
+
+html.theme-light .custom-scrollbar::-webkit-scrollbar-thumb{
+  background: rgba(16,185,129,0.6);
+}
+
+html.theme-light .custom-scrollbar::-webkit-scrollbar-thumb:hover{
+  background: rgba(16,185,129,0.8);
+}
+
+::-webkit-scrollbar{
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb{
+  background: rgba(16,185,129,0.7);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover{
+  background: rgba(16,185,129,0.9);
+}
+::-webkit-scrollbar-track{
+  background: rgba(220,252,231,0.3);
+}
